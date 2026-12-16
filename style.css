@@ -12,9 +12,6 @@ body.home {
     background-color: #7391f1;
 }
 
-main {
-    background-color: #e6d88f;
-}
 
 div.full-header {
     display: flex;
@@ -37,6 +34,21 @@ p.name {
     right: 0;
 }
 
+.hover-name:hover {
+    color:rgb(246, 255, 0);
+    font-size: 30px;
+}
+
+a.current {
+    color:#99faa8;
+    text-decoration: none;
+    font-weight: bolder;
+}
+
+a.current:hover {
+    background-color:#0091ff;
+}
+
 .webkit-scroll-container {
     display: flex;
     gap: 16px;                  
@@ -45,6 +57,8 @@ p.name {
     margin-top: 5%;
     margin-bottom: 5%;
 
+    background-color: #e6d88f;
+
     overflow-x: auto;           
     overflow-y: hidden;         
     scroll-behavior: smooth;    
@@ -52,6 +66,13 @@ p.name {
     -webkit-overflow-scrolling: touch;
 
     will-change: transform;
+}
+
+p.cat1 {
+    font-size: 20px;
+    font-family: Itangiuh;
+    font-weight: bold;
+    padding-right: 2%;
 }
 
 .webkit-scroll-container img {
@@ -82,6 +103,70 @@ p.name {
     object-fit: cover;
 }
 
+.image-container:hover .overlay,
+.image-container:focus-within .overlay {
+    opacity: 1;
+}
+
+.webkit-scroll-container2 {
+    display: flex;
+    gap: 16px;                  
+    width: 100%;
+    padding: 20px;
+    margin-top: 5%;
+    margin-bottom: 5%;
+
+    background-color: #f1bb6a;
+
+    overflow-x: auto;           
+    overflow-y: hidden;         
+    scroll-behavior: smooth;    
+
+    -webkit-overflow-scrolling: touch;
+
+    will-change: transform;
+}
+
+p.cat2 {
+    font-size: 20px;
+    font-family: Itangiuh;
+    font-weight: bold;
+    padding-right: 2%;
+}
+
+.webkit-scroll-container2 img {
+    height: 300px;              
+    width: auto;                
+    flex-shrink: 0;             
+
+    object-fit: cover;          
+    border-radius: 8px;
+}
+
+.webkit-scroll-container2::-webkit-scrollbar {
+    display: none; 
+}
+
+.image-container2 {
+    position: relative;
+    height: 300px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.image-container2 img {
+    display: block;
+    height: 300px;
+    width: auto;
+    object-fit: cover;
+}
+
+.image-container2:hover .overlay,
+.image-container2:focus-within .overlay {
+    opacity: 1;
+}
+
 .overlay {
     position: absolute;
     inset: 0;
@@ -95,10 +180,12 @@ p.name {
     transition: opacity 0.3s ease;
 }
 
-.image-container:hover .overlay,
-.image-container:focus-within .overlay {
-    opacity: 1;
+a.desc {
+    color:#f7b44f;
+    text-decoration: none;
+    font-weight: bolder;
 }
+
 
 .charm-regular {
     font-family: "Charm", cursive;
